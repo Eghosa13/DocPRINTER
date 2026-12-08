@@ -1,0 +1,19 @@
+# Doc Printer - install with:  pip install -r requirements.txt
+
+# PDF rendering, merging and file conversion
+pymupdf>=1.24.3
+
+# Drag & drop support for the Tkinter window
+tkinterdnd2>=0.3.0
+
+# Image handling (webp support, transparency, Windows printing)
+pillow>=9.0.0
+
+# Windows only: double-sided printing through the printer driver
+pywin32>=300; sys_platform == "win32"
+
+# Notes:
+# - Tkinter ships with Python on Windows and macOS.
+#   On Debian/Ubuntu Linux install it with:  sudo apt install python3-tk
+# - Optional: LibreOffice ("soffice") lets the app open Word/Excel/PowerPoint files.
+# - macOS/Linux printing uses the CUPS "lp" command, which is normally already installed.
